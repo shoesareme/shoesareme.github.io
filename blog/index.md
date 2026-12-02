@@ -8,7 +8,7 @@ This is my blog, where I usually discuss mathematical facts or details about my 
 
 Click [here](https://shoesareme.github.io/blog/blog7)
 
-## Mathematical Shorts
+## Mathematical Shorts (Last Updated 11/23/2026)
 
 [Here](https://shoesareme.github.io/blog/shorts) are a bunch of mini-blogs (named "shorts" after YouTube shorts and similar platforms).
 

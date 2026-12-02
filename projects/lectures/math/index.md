@@ -40,6 +40,16 @@ A collection of notes concerning important techniques for physics and applicatio
 
 See [here](https://www.overleaf.com/read/vwbzsydmfhnc#8fbbae).
 
+### Proofs that 1+1=2 (12/1/2026)
+
+This is mostly a joke written for my friend after we extensively discussed $$1+1=2$$. It also gives a preview of my upcoming research project.
+
+See [here](https://shoesareme.github.io/projects/lectures/math/oneplusoneeqtwo.pdf).
+
+#### References
+
+To be added.
+
 ### LEAN Notes (8/2026)
 
 See [here](https://shoesareme.github.io/projects/lectures/math/leanclass/notes).
