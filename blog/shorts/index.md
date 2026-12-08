@@ -7,10 +7,13 @@ Note: These were originally hosted on a different website, and I moved them over
 ## Motivation for Lebesgue Integration (12/7/2026)
 
 Consider the following integral:
+
 $$
 \int_{0}^{1} 1 \ \mathrm{d}x = 1.
 $$
+
 Thinking of integrals as areas under curves, we see that the above integral tells us that the area formed by the square $$[0,1] \times [0,1]$$ is $$1$$. However, we can also think of this function a different way. If we consider the functions of the form $$f : [0,1] \to \{0,1\}$$, the integral $$\displaystyle \int f$$  tells us the "percent of $$[0,1]$$ covered by $$f$$". For instance, consider 
+
 $$
 f (x) = 
 \begin{cases} 
@@ -18,11 +21,13 @@ f (x) =
 0 & \textrm{if } x > 1/2.
 \end{cases}
 $$
+
 The integral $$\displaystyle \int_{0}^{1} f(x)\ \mathrm{d}x = \frac{1}{2}$$ because $$f$$ is $$1$$ for half of the interval. 
 
 **Question.** How much do the rationals within $$[0,1]$$ cover?
 
 Well, let us consider the function provided by 
+
 $$
 \mathbf{1}_{\mathbb{Q}} (x) = 
 \begin{cases} 
@@ -30,14 +35,19 @@ $$
 0 & \textrm{if } x \not\in \mathbb{Q}.
 \end{cases}
 $$
+
 Such a function is very famous, and it is known as the Dirichlet function (also known as the indicator function of the rationals). However, such a function would obviously not admit an elementary antiderivative (where would you even start?), so let us go back to the definition for the Riemann integral:
+
 $$
 \int_{0}^{1} \mathbf{1}_{\mathbb{Q}} (x) \ \mathrm{d}x = \lim_{n \to \infty} \sum_{i=1}^{n} \mathbf{1}_{\mathbb{Q}} (x_{i}^{*}) \Delta x_{i},
 $$
+
 where $$x_{i}^{*}$$ are the points for an equal partition to $$[0,1]$$ and $$\Delta x_{i}$$ is the change in such a partition. As a side note, an analysis student might raise their hand and say that this isn't the actual definition for the Riemann integral. They are correct, but they also probably already know what a Lebesgue integral is, and even if they don't we are not going to give any sufficient formal treatment of the Lebesgue integral here so this will be of little help to them (the rigor level will be similar to high school mathematics). That aside, let us continue. In AP Calculus BC, we know there are various techniques to choose the points from the partition we made. Suppose we chose the left end point, so partitions would be sampled from $$0$$ ($$n = 1$$) and then $$0,0.5$$ ($$n = 2$$) and so on. Clearly, every point is rational so the conclusion is the integral evaluates to $$1$$. This is similarly true for the right and midpoint rules. However, the choice of $$x_{i}^{*}$$ was never limited like that. For AP Calculus BC integrals, it just so happened that it didn't matter what choice was made as the limit to infinity made them all the same. Instead, in each of the $$\Delta x_{i}$$ tolerances, let us choose an irrational number. We can do this because the irrational numbers are dense (between any two irrational numbers, there is always another one). Of course, you can come up with some formula to make the choice more "procedural", but it is not necessary. This time, the sum comes out to $$0$$, which is a problem because the last time I checked $$0 \neq 1$$. What is going on here? As it turns out, the Riemann integral (even the more sophisticated definition) fails to evalaute this integral. In order to evalaute it, we would need to develop an entirely new theory of mathematics to be able to quantify length for weird intervals. One question might be, what is the ratio between the number of rationals to the number of reals? As it turns out, the answer is $$0$$, and this also concludes that 
+
 $$
 \int_{0}^{1} \mathbf{1}_{\mathbb{Q}} (x) \ \mathrm{d} \mu(x) = 0.
 $$
+
 The subject of measure theory and properly exploring Lebesgue Integration will be a future topic.
 
 ## Generalized Boolean Algebras (11/23/2026)
@@ -56,9 +66,11 @@ Notice that laws commonly associated with Boolean Algebras hold. For instance, c
 ## Probability and Modus Ponens (11/11/2026)
 
 The derivation provided by 
+
 $$
 P(q \mid p)P(p) = P(p \cap q)
 $$
+
 can be seen as a generalization of the modus ponens law (technicalities apply). In logic, we have rule of inference called modus ponens which states: 
 
 1. $$p$$
