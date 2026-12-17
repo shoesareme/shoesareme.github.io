@@ -4,7 +4,7 @@ All research can be found [here](https://shoesareme.github.io/projects/research/
 
 ## Selected Works
 
-### An Expansion on Infinite Multisets and M-Cardinality (UNPUBLISHED)
+### An Expansion on Infinite Multisets and M-Cardinality (UNDER REVIEW)
 
 > Category: Mathematics (multisets, infinity, cardinality)
 
@@ -22,4 +22,6 @@ Since the early 2000s, Ashburn, a satellite city to DC, has urbanized rapidly an
 
 ## Currently Researching
 
-Currently, I am working on investigating the untyped $$\lambda$$-calculus. Specifically, I am working towards developing an interactive theorem prover for the $$\lambda$$-calculus and investigating the $$\lambda$$-calculus' various models (e.g., Scott's $$D^{\infty}$$ model).
+### $$\lambda$$-Calculus Proof Assistant
+
+Currently, I am working on investigating the untyped $$\lambda$$-calculus. Specifically, I am working towards developing an interactive theorem prover for the $$\lambda$$-calculus and investigating the $$\lambda$$-calculus' various models (e.g., Scott's $$D^{\infty}$$ model). My current progress can be found [here](https://github.com/VJZ-Corp/Untyped-Lambda-Calculus-Proof-Assistant/tree/dev).
