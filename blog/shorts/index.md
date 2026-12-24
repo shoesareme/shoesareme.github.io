@@ -16,6 +16,8 @@ Essentially, we are able to "left-cancel" $$f$$. As an exercise, prove that this
 
 The great intuition we can get from the above definition is that injectivity actually just means "invertible" (which, if you have taken linear algebra, should be obvious). But we don't even need an inverse technically! Usually, we do. In the set theoretic example, there should be $$f^{-1}$$ (this is also why we write inverses of functions with the $${}^{-1}$$ superscript, it is the inverse element!). One can also see that this definition of injectivity would work for matrix transformations, group homomorphisms, etc. More importantly, consider the structure $$(\mathbb{N}, +)$$. It is trivial that $$q + n = q + m$$ implies $$n = m$$. Thus, all naturals are injective!
 
+(Extra Notes: I am obligated to say that the above definition needs to take place in a suitable category, and that the philosophy from the hint is a nod to structural set theory.)
+
 ## Motivation for Lebesgue Integration (12/7/2026)
 
 Consider the following integral:
