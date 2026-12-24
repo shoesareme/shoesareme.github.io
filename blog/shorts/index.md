@@ -6,7 +6,7 @@ Note: These were originally hosted on a different website, and I moved them over
 
 ## Injective Natural Numbers (12/24/2026)
 
-Question: What are the "injective" natural numbers? 
+**Question.** What are the "injective" natural numbers? 
 
 ... What? That is obviously an absurd question, since functions are injective, not numbers... right? Well, let us broaden our perspectives. Imagine we consider all the functions acting on sets, what does it mean for $$f : A \to B$$ to be injective? Well, for all $$x,y \in A$$, $$f(x)=f(y)$$ implies $$x=y$$. For various reasons, there is a more general perspective we will take: 
 
