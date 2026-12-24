@@ -4,6 +4,18 @@ Here is a list of mathematical "shorts" that I have written throughout the years
 
 Note: These were originally hosted on a different website, and I moved them over here. As such, some of the formatting might seem off.
 
+## Injective Natural Numbers (12/24/2026)
+
+Question: What are the "injective" natural numbers? 
+
+... What? That is obviously an absurd question, since functions are injective, not numbers... right? Well, let us broaden our perspectives. Imagine we consider all the functions acting on sets, what does it mean for $$f : A \to B$$ to be injective? Well, for all $$x,y \in A$$, $$f(x)=f(y)$$ implies $$x=y$$. For various reasons, there is a more general perspective we will take: 
+
+**Definition.** We call $$f$$ injective if for all $$g,h$$, $$f \circ g = f \circ h$$ implies $$g = h$$. 
+
+Essentially, we are able to "left-cancel" $$f$$. As an exercise, prove that this is equivalent to the set theoretic definition of injectivity (hint: let $$f : A \to B$$ and consider $$g,h : \mathbf{1} \to A$$ where $$\mathbf{1} = \{\star\}$$ is a set with only one element). In fact, some may argue this definition isn't just mathematically equivalent, they may argue that the above statement is literally identical to the set theoretic injectivity definition (using philosophy given by the hint). The usefulness of the above definition is that $$f,g,h$$ need not be functions, and $$\circ$$ doesn't have to be a operator about function composition. It can be anything! (that satisfies associativity and identity). 
+
+The great intuition we can get from the above definition is that injectivity actually just means "invertible" (which, if you have taken linear algebra, should be obvious). But we don't even need an inverse technically! Usually, we do. In the set theoretic example, there should be $$f^{-1}$$ (this is also why we write inverses of functions with the $${}^{-1}$$ superscript, it is the inverse element!). One can also see that this definition of injectivity would work for matrix transformations, group homomorphisms, etc. More importantly, consider the structure $$(\mathbb{N}, +)$$. It is trivial that $$q + n = q + m$$ implies $$n = m$$. Thus, all naturals are injective!
+
 ## Motivation for Lebesgue Integration (12/7/2026)
 
 Consider the following integral:
